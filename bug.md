@@ -9,3 +9,12 @@ github直接输入网址的时候 数据也是空的 是[]。也就是说 这个
 组织成员对组织的项目都具有修改，添加，删除全部的权限。这个要特别注意。
 如果需要分析用户的组织的项目，需要用户重新赋予权限，增加admin:org_hook的权限，否则不能对用户的组织进行分析。当然这个这个权限是针对hook的权限的。
 
+
+
+注意:
+
+`http://api.geonames.org/searchJSON?q=Earth&maxRows=1&username=no10bus` 这个请求里面返回的数据里面没有 `countryCode` 这个key。这个使得程序出现了501错误。
+返回数据:
+```
+ {"totalResultsCount":687,"geonames":[{"lng":"0","geonameId":6295630,"name":"Earth","fclName":"parks,area, ...","toponymName":"Earth","countryName":"","fcodeName":"area","adminName1":"","lat":"0","fcl":"L","fcode":"AREA","population":6814400000}]}
+```
