@@ -18,3 +18,10 @@ github直接输入网址的时候 数据也是空的 是[]。也就是说 这个
 ```
  {"totalResultsCount":687,"geonames":[{"lng":"0","geonameId":6295630,"name":"Earth","fclName":"parks,area, ...","toponymName":"Earth","countryName":"","fcodeName":"area","adminName1":"","lat":"0","fcl":"L","fcode":"AREA","population":6814400000}]}
 ```
+
+
+
+sentry的配置注意事项:
+sentry的版本是6.4.4  7.x版本总是会报错 2006 mysql connection
+此外与之想配对的raven的版本也需要配对，不能是最新的，否则sentry不能接受到任何exception日志信息。
+raven的版本号是4.0.0
