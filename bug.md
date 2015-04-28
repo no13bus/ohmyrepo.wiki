@@ -24,4 +24,6 @@ github直接输入网址的时候 数据也是空的 是[]。也就是说 这个
 sentry的配置注意事项:
 sentry的版本是6.4.4  7.x版本总是会报错 2006 mysql connection
 此外与之想配对的raven的版本也需要配对，不能是最新的，否则sentry不能接受到任何exception日志信息。
-raven的版本号是4.0.0
+raven的版本号是4.0.0(4.2.2)也可以用的
+
+如果出现 `SuspiciousOperation: Invalid HTTP_HOST header (you may need to set ALLOWED_HOSTS): localhost` 这样的错误，那么就修改sentry的配置文件 里面加一行  ALLOWED_HOSTS=['*']
